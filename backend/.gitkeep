@@ -1,0 +1,4 @@
+# This file ensures the uploads and reports directories are tracked by git
+# The actual directories will be created automatically when the server runs
+
+
